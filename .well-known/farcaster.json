@@ -1,0 +1,18 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjE3NjUyLCJ0eXBlIjoiY3VzdG9keSIsImtleSI6IjB4RGM1QmU0Mjg2MEZBRDQ3MTFlQTQ5Nzk4QzE2RDRmMjgwQUMxMzZGMyJ9",
+    "payload": "eyJkb21haW4iOiJyYW5kb20tcHJvamVjdC1zYWJsZS52ZXJjZWwuYXBwIn0",
+    "signature": "MHg0Y2FlNDFhYWQzMThlOTg4OThhY2FlNTEwMmIyMDMxMzk3NDA5ZjM1NWQ4MDM3ZmEzMWMwYWI4ZjQxM2Y2YjYyMzQ5M2RlOTczNmRhNjYwYzg2YThkZGM1OGZhZTk0Y2MxMjIwY2M1MjYwNDVkNjJkM2EzYTQyYzliNjg3OTg5ZTFi"
+  },
+  "frame": {
+    "version": "1",
+    "name": "Interactive Orbital Resonance",
+    "iconUrl": "https://random-project-sable.vercel.app/icon.png",
+    "homeUrl": "https://random-project-sable.vercel.app",
+    "imageUrl": "https://random-project-sable.vercel.app/image.JPG",
+    "buttonTitle": "ORBIT",
+    "splashImageUrl": "https://random-project-sable.vercel.app/splash.png",
+    "splashBackgroundColor": "#111111",
+    "webhookUrl": "https://random-project-sable.vercel.app/api/webhook"
+  }
+}
